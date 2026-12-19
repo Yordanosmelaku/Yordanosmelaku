@@ -21,6 +21,9 @@ I work on both sides of security. At Ethiopia's Information Network Security Adm
 - Findings reports with proof of concept and remediation advice
 
 ### 🔧 Projects
+
+**📄 [Sample web app penetration test report](https://github.com/Yordanosmelaku/web-pentest-report-sample)**: the format I deliver to clients, with 6 findings scored with CVSS 3.1, evidence and fixes (tested on OWASP Juice Shop).
+
 | Project | What it does |
 |---|---|
 | [soc-log-analyzer](https://github.com/Yordanosmelaku/soc-log-analyzer) | Detects SSH brute force and post-compromise activity in Linux auth logs, mapped to MITRE ATT&CK |
