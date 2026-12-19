@@ -25,6 +25,7 @@ I work on both sides of security. At Ethiopia's Information Network Security Adm
 |---|---|
 | [soc-log-analyzer](https://github.com/Yordanosmelaku/soc-log-analyzer) | Detects SSH brute force and post-compromise activity in Linux auth logs, mapped to MITRE ATT&CK |
 | [ioc-extractor](https://github.com/Yordanosmelaku/ioc-extractor) | Extracts and defangs IPs, domains, URLs, hashes and CVEs from threat reports and alerts |
+| [cve-attack-detector](https://github.com/Yordanosmelaku/cve-attack-detector) | Detects exploitation attempts for 9 critical CVEs (Log4Shell, Spring4Shell, ProxyShell, MOVEit, Citrix...) in web logs, with Sigma rules for SIEMs |
 
 ### 🎓 Education & certifications
 - B.Sc. Computer Science, Arba Minch University (CGPA 3.58)
